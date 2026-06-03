@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pusit Seephueng — Clinical Data Scientist</title>
+  <meta name="description" content="Personal site of Pusit Seephueng, clinical data scientist and physician applying machine learning in healthcare." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="assets/css/style.css?v=17" />
+  <!-- Set theme before paint to avoid flash of wrong theme -->
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">Pusit Seephueng</a>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="blog/">Blog</a>
+        <a href="contact/">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"></button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero" style="border-bottom:none;">
+      <div class="hero-grid">
+        <!-- TODO: replace with assets/img/photo.jpg -->
+        <img class="hero-photo" src="assets/img/photo.jpg"
+             alt="Pusit Seephueng"
+             onerror="this.outerHTML='&lt;div class=&quot;hero-photo&quot;&gt;Add photo&lt;br&gt;assets/img/photo.jpg&lt;/div&gt;'" />
+        <div class="hero-body">
+          <h1>Pusit Seephueng</h1>
+          <p class="tagline">Clinical Data Scientist &amp; Physician (MD) —
+            applying machine learning in healthcare to support doctors and
+            improve patient care.</p>
+          <div class="social">
+            <a data-field="email" data-keep-text href="mailto:pusit.see@cmu.ac.th">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email</a>
+            <a data-field="linkedin" data-keep-text href="https://www.linkedin.com/in/pusit-seephueng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+            <a data-field="scholar" data-keep-text href="https://scholar.google.com/citations?user=lwkwHZYAAAAJ" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Scholar</a>
+            <a data-field="github" data-keep-text href="https://github.com/pusit-s" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <div class="prose">
+        <p>I am a clinical data scientist and physician based in Chiang Mai,
+          Thailand. I trained as a medical doctor (MD) at Chiang Mai University and
+          went on to earn an MSc in Data Science, and I now work at the Global Health
+          Research Center, Faculty of Medicine, CMU. My main goal is to facilitate
+          doctors' work and improve patients' health through machine learning and
+          thoughtful technology.</p>
+        <p>My work sits at the intersection of medicine and machine learning. I have
+          built ETL pipelines for large public-health datasets, contributed to
+          clinical dashboards for primary care, and developed predictive models for
+          problems such as safely discontinuing renal replacement therapy and
+          screening high-alert drugs. I am particularly interested in large language
+          models in medical contexts, clinical prediction, and reinforcement learning
+          for treatment decisions.</p>
+        <p>Coming from a clinical background, I care about building systems that are
+          reliable, interpretable, and genuinely useful at the bedside. I am always
+          happy to collaborate on healthcare and ML problems — feel free to reach
+          out.</p>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+      <!-- Entries render from data/experience.js -->
+      <div class="timeline" data-render="experience"></div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <!-- Entries render from data/education.js -->
+      <div class="timeline" data-render="education"></div>
+    </section>
+
+    <!-- ===================== RESEARCH & PAPERS ===================== -->
+    <section id="papers">
+      <h2 class="section-title">Research &amp; Papers</h2>
+
+      <!-- Cards render from data/papers.js (items with featured: true) -->
+      <div data-render="papers" data-mode="featured"></div>
+
+      <p style="margin-top:18px;"><a href="papers/">See all publications →</a></p>
+    </section>
+
+    <!-- ===================== ML PROJECTS ===================== -->
+    <section id="projects">
+      <h2 class="section-title">ML Projects</h2>
+
+      <!-- Cards render from data/projects.js (items with featured: true) -->
+      <div data-render="projects" data-mode="featured"></div>
+
+      <p style="margin-top:18px;"><a href="projects/">See all projects →</a></p>
+    </section>
+
+    <!-- ===================== SKILLS & TOOLS ===================== -->
+    <section id="skills">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+
+      <!-- Groups render from data/skills.js -->
+      <div data-render="skills"></div>
+    </section>
+
+    <!-- ===================== BLOG ===================== -->
+    <section id="blog">
+      <h2 class="section-title">Blog</h2>
+
+      <!-- Posts render from data/blog.js -->
+      <div data-render="blog-posts"></div>
+
+      <p style="margin-top:18px;"><a href="blog/">See all posts →</a></p>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" style="border-bottom:none;">
+      <h2 class="section-title">Contact</h2>
+      <!-- Values bound from data/profile.js -->
+      <ul class="contact-list">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a data-field="email" href="#">…</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <a data-field="linkedin" href="#" target="_blank" rel="noopener">…</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>
+          <a data-field="scholar" href="#" target="_blank" rel="noopener">…</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/></svg>
+          <a data-field="github" href="#" target="_blank" rel="noopener">…</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <nav class="footer-links">
+      <a href="#hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a>
+      <a href="blog/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Blog</a>
+      <a href="contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Contact</a>
+    </nav>
+    <div>© <span id="year"></span> Pusit Seephueng</div>
+  </footer>
+
+  <!-- Section content (edit these) + renderer.
+       Bump ?v=N when you change a data file to force browsers to reload it. -->
+  <script src="data/profile.js?v=17"></script>
+  <script src="data/experience.js?v=17"></script>
+  <script src="data/education.js?v=17"></script>
+  <script src="data/papers.js?v=17"></script>
+  <script src="data/projects.js?v=17"></script>
+  <script src="data/skills.js?v=17"></script>
+  <script src="data/certifications.js?v=17"></script>
+  <script src="data/blog.js?v=17"></script>
+  <script src="assets/js/render.js?v=17"></script>
+  <script src="assets/js/ui.js?v=17"></script>
+  <script src="assets/js/theme.js?v=17"></script>
+
+</body>
+</html>

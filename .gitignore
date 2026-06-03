@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+
+# Node (if you ever add tooling)
+node_modules/
+
+# LaTeX build artifacts are ignored inside resume/ via resume/.gitignore
